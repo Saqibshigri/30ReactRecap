@@ -1,0 +1,1 @@
+props are the special keyword in the react which are mostly used to transfer data from the parent component to the child component we can say the props a data carrier or means of data transfer.
